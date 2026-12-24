@@ -540,6 +540,41 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+  
+/* FIXED LETTER DISPLAY */
+
+.envelope.open {
+  overflow: visible;
+  z-index: 5;
+}
+
+.envelope.open .letter-paper {
+  height: 290px;
+  min-height: 290px;
+  bottom: 10px;
+  transform: translateY(-115px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  z-index: 5;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px #a95c7625;
+}
+
+.envelope.open .envelope-heart {
+  display: none;
+}
+
+.letter-paper p {
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.letter-hint {
+  position: relative;
+  z-index: 6;
+}
+
 </style>
 </head>
 
