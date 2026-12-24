@@ -1,0 +1,929 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Princess ♡</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink: #f5b8cb;
+  --deep: #c65f85;
+  --dark: #553342;
+  --muted: #987785;
+  --cream: #fff9fb;
+  --light: #fff0f5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--dark);
+  background: var(--cream);
+  overflow-x: hidden;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+section {
+  padding: 85px 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 850px;
+  margin: auto;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+h2 {
+  font-size: clamp(32px, 7vw, 47px);
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.eyebrow {
+  color: var(--deep);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.section-intro {
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: 550px;
+  margin: 0 auto 38px;
+  font-size: 14px;
+}
+
+.center {
+  text-align: center;
+}
+
+.pink-text {
+  color: var(--deep);
+}
+
+.btn {
+  display: inline-block;
+  border: none;
+  background: var(--deep);
+  color: white;
+  padding: 14px 25px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 13px;
+  transition: .25s;
+  box-shadow: 0 8px 22px #c65f8530;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  background: #ad4c71;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--deep);
+  border: 1px solid var(--pink);
+  box-shadow: none;
+}
+
+.btn-outline:hover {
+  background: var(--light);
+  color: var(--deep);
+}
+
+/* Floating hearts */
+
+.floating-heart {
+  position: fixed;
+  bottom: -30px;
+  color: #e9a3bc;
+  opacity: .35;
+  pointer-events: none;
+  z-index: 0;
+  animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(35deg);
+    opacity: 0;
+  }
+}
+
+/* Welcome */
+
+.hero {
+  min-height: 100svh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  padding: 30px 20px;
+  background:
+    radial-gradient(circle at 20% 20%, #f9d6e3 0, transparent 30%),
+    radial-gradient(circle at 80% 80%, #f6dbe5 0, transparent 35%),
+    linear-gradient(135deg, #fff9fb, #ffeef4);
+}
+
+.hero-content {
+  max-width: 650px;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-small {
+  font-size: 13px;
+  color: var(--deep);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: clamp(55px, 13vw, 95px);
+  color: var(--deep);
+  line-height: 1.05;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.9;
+  max-width: 400px;
+  margin: 0 auto 30px;
+}
+
+.hero-heart {
+  font-size: 32px;
+  display: block;
+  margin-bottom: 15px;
+  animation: heartbeat 1.8s infinite;
+}
+
+@keyframes heartbeat {
+  50% { transform: scale(1.2); }
+}
+
+/* Little things */
+
+.little-section {
+  background: white;
+}
+
+.little-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.little-card {
+  background: var(--cream);
+  border: 1px solid #f8e1e9;
+  border-radius: 20px;
+  padding: 24px 18px;
+  text-align: left;
+  transition: .3s;
+}
+
+.little-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px #b95b7c12;
+}
+
+.little-card .emoji {
+  font-size: 25px;
+  display: block;
+  margin-bottom: 13px;
+}
+
+.little-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.little-card p {
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+/* Letter */
+
+.letter-section {
+  background: #fff2f6;
+}
+
+.envelope-wrap {
+  max-width: 440px;
+  margin: 45px auto 0;
+  text-align: center;
+}
+
+.envelope {
+  position: relative;
+  height: 230px;
+  background: #e9a9bf;
+  border-radius: 8px;
+  box-shadow: 0 15px 30px #a95c761c;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.envelope::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #f4c6d5;
+  clip-path: polygon(0 0, 50% 55%, 100% 0);
+  z-index: 3;
+  transition: .6s;
+  transform-origin: top;
+}
+
+.envelope::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #dc91ad;
+  clip-path: polygon(0 100%, 50% 45%, 100% 100%);
+  z-index: 2;
+}
+
+.envelope-heart {
+  position: absolute;
+  z-index: 4;
+  top: 47%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 35px;
+}
+
+.envelope.open::before {
+  transform: rotateX(180deg);
+}
+
+.letter-paper {
+  position: absolute;
+  z-index: 1;
+  left: 5%;
+  width: 90%;
+  bottom: 10px;
+  height: 190px;
+  background: white;
+  border-radius: 5px;
+  padding: 20px;
+  text-align: left;
+  transition: .7s;
+  overflow: hidden;
+}
+
+.envelope.open .letter-paper {
+  transform: translateY(-115px);
+}
+
+.letter-paper h3 {
+  color: var(--deep);
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.letter-paper p {
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.letter-hint {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 20px;
+}
+
+/* Things I adore */
+
+.adore-section {
+  background: white;
+}
+
+.adore-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
+  margin-top: 35px;
+}
+
+.adore-card {
+  border-radius: 18px;
+  background: #fff5f8;
+  padding: 20px 15px;
+  min-height: 125px;
+  border: 1px solid #f9e2ea;
+  text-align: left;
+}
+
+.adore-card span {
+  font-size: 20px;
+}
+
+.adore-card p {
+  font-size: 12px;
+  line-height: 1.7;
+  margin-top: 10px;
+  color: #805b6a;
+}
+
+/* Thought jar */
+
+.jar-section {
+  background: #fff2f6;
+}
+
+.jar {
+  width: 150px;
+  height: 175px;
+  border: 3px solid #e6a9bf;
+  border-radius: 25px 25px 35px 35px;
+  margin: 30px auto 25px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffffff80;
+  box-shadow: inset 0 0 25px #f6c6d8;
+}
+
+.jar::before {
+  content: "";
+  position: absolute;
+  width: 75px;
+  height: 15px;
+  top: -14px;
+  border: 3px solid #e6a9bf;
+  border-radius: 7px;
+  background: #f8dce6;
+}
+
+.jar span {
+  font-size: 65px;
+}
+
+.thought-box {
+  max-width: 440px;
+  min-height: 85px;
+  margin: 0 auto 25px;
+  padding: 22px;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 8px 20px #a95c7610;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.thought-box p {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--deep);
+}
+
+/* Distance */
+
+.distance-section {
+  background: white;
+}
+
+.distance-card {
+  margin: 35px auto 0;
+  max-width: 580px;
+  background: linear-gradient(135deg, #fff1f6, #fff9fb);
+  border-radius: 25px;
+  padding: 35px 23px;
+  text-align: center;
+  border: 1px solid #f5dce5;
+}
+
+.distance-card .big-heart {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.distance-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 22px;
+}
+
+.miss-response {
+  min-height: 45px;
+  margin-top: 20px;
+  color: var(--deep);
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+/* Secret */
+
+.secret-section {
+  background: #fff2f6;
+}
+
+.secret-card {
+  max-width: 500px;
+  margin: 35px auto 0;
+  padding: 30px 22px;
+  background: white;
+  border-radius: 23px;
+  box-shadow: 0 10px 30px #a95c7610;
+}
+
+.secret-card p {
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--muted);
+  margin-top: 15px;
+}
+
+.secret-message {
+  display: none;
+  margin-top: 22px;
+  padding: 20px;
+  background: #fff1f6;
+  border-radius: 15px;
+  color: var(--deep);
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+.secret-message.show {
+  display: block;
+  animation: appear .5s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Ending */
+
+.ending-section {
+  min-height: 85svh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background:
+    radial-gradient(circle at 50% 20%, #f8d6e2, transparent 45%),
+    linear-gradient(135deg, #fff8fb, #ffeef4);
+}
+
+.ending-content {
+  max-width: 600px;
+}
+
+.ending-content .end-heart {
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+
+.ending-content h2 {
+  color: var(--deep);
+  margin-bottom: 22px;
+}
+
+.ending-content p {
+  font-size: 14px;
+  line-height: 2;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.signature {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  color: var(--deep);
+  font-style: italic;
+  margin-top: 30px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px 15px;
+  background: #fff;
+  color: #b28b9a;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+/* Mobile */
+
+@media (max-width: 550px) {
+  section {
+    padding: 70px 18px;
+  }
+
+  .little-grid,
+  .adore-grid {
+    gap: 10px;
+  }
+
+  .little-card {
+    padding: 20px 14px;
+  }
+
+  .little-card h3 {
+    font-size: 16px;
+  }
+
+  .adore-card {
+    padding: 17px 12px;
+  }
+
+  .envelope {
+    height: 215px;
+  }
+}
+
+@media (max-width: 350px) {
+  .little-grid,
+  .adore-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 1. WELCOME -->
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="hero-heart">♡</span>
+    <div class="hero-small">A little something for someone special</div>
+    <h1>Hey, Princess.</h1>
+    <p>
+      I made a little corner of the internet just for you.
+      Nothing too serious... just a few things I thought you should know.
+    </p>
+    <button class="btn" onclick="goTo('little')">
+      Come inside ♡
+    </button>
+    <div style="margin-top:45px;color:#b58a9a;font-size:11px;letter-spacing:2px;">
+      MADE WITH A LITTLE TOO MUCH AFFECTION
+    </div>
+  </div>
+</section>
+
+<!-- 2. THE LITTLE THINGS -->
+
+<section class="little-section" id="little">
+  <div class="container center">
+    <div class="eyebrow">The little things</div>
+    <h2>It's the little things <span class="pink-text">about you.</span></h2>
+    <p class="section-intro">
+      Sometimes it's not even the big things. It's the tiny details
+      that somehow make you so easy to adore.
+    </p>
+
+    <div class="little-grid">
+      <div class="little-card">
+        <span class="emoji">♡</span>
+        <h3>Your smile</h3>
+        <p>Honestly, you should be careful with that smile. It's becoming a serious distraction.</p>
+      </div>
+
+      <div class="little-card">
+        <span class="emoji">☁️</span>
+        <h3>Your presence</h3>
+        <p>Somehow, even an ordinary conversation with you can make my day better.</p>
+      </div>
+
+      <div class="little-card">
+        <span class="emoji">✨</span>
+        <h3>Your little ways</h3>
+        <p>It's the random things you do that make you you. I notice more than you think.</p>
+      </div>
+
+      <div class="little-card">
+        <span class="emoji">🌷</span>
+        <h3>Your personality</h3>
+        <p>Pretty face, lovely personality. You're honestly making it difficult to act normal.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. THE LETTER -->
+
+<section class="letter-section" id="letter">
+  <div class="container center">
+    <div class="eyebrow">A little letter</div>
+    <h2>Something I wanted <span class="pink-text">you to read.</span></h2>
+    <p class="section-intro">
+      I could have just sent you a message, but where's the fun in that?
+    </p>
+
+    <div class="envelope-wrap">
+      <div class="envelope" id="envelope" onclick="openLetter()">
+        <div class="letter-paper">
+          <h3>Dear Princess,</h3>
+          <p>
+            I was going to play it cool, but then you happened.
+            So much for that. 😭
+            <br><br>
+            I just wanted you to know that I genuinely enjoy having you
+            around. Even the smallest moments with you have a way of
+            staying on my mind.
+            <br><br>
+            Don't let this get to your head though. Actually, never mind.
+            It probably already has.
+            <br><br>
+            With affection, ♡
+          </p>
+        </div>
+        <div class="envelope-heart">♡</div>
+      </div>
+
+      <p class="letter-hint" id="letterHint">Tap the envelope to open your letter ♡</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. TEN THINGS -->
+
+<section class="adore-section" id="adore">
+  <div class="container center">
+    <div class="eyebrow">A list I could keep adding to</div>
+    <h2>10 things I <span class="pink-text">adore about you.</span></h2>
+    <p class="section-intro">
+      Just ten for now. Don't get too comfortable, I could make this list longer.
+    </p>
+
+    <div class="adore-grid">
+      <div class="adore-card"><span>01 ♡</span><p>Your beautiful smile.</p></div>
+      <div class="adore-card"><span>02 ♡</span><p>The way you make conversations interesting.</p></div>
+      <div class="adore-card"><span>03 ♡</span><p>Your voice. Yes, I'm paying attention.</p></div>
+      <div class="adore-card"><span>04 ♡</span><p>Your random little moments.</p></div>
+      <div class="adore-card"><span>05 ♡</span><p>How you can make me smile without even trying.</p></div>
+      <div class="adore-card"><span>06 ♡</span><p>Your personality. It's a whole experience.</p></div>
+      <div class="adore-card"><span>07 ♡</span><p>The way you make ordinary days feel special.</p></div>
+      <div class="adore-card"><span>08 ♡</span><p>Your little habits that make you unique.</p></div>
+      <div class="adore-card"><span>09 ♡</span><p>How effortlessly lovely you are.</p></div>
+      <div class="adore-card"><span>10 ♡</span><p>Simply being you. That's enough.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. THOUGHT JAR -->
+
+<section class="jar-section" id="jar">
+  <div class="container center">
+    <div class="eyebrow">A jar full of thoughts</div>
+    <h2>Little reminders <span class="pink-text">for you.</span></h2>
+    <p class="section-intro">
+      Whenever you need a little smile, pick a thought from the jar.
+    </p>
+
+    <div class="jar"><span>💌</span></div>
+
+    <div class="thought-box">
+      <p id="thoughtText">Your next little reminder is waiting...</p>
+    </div>
+
+    <button class="btn" onclick="newThought()">Pick a thought ♡</button>
+  </div>
+</section>
+
+<!-- 6. DISTANCE -->
+
+<section class="distance-section" id="distance">
+  <div class="container center">
+    <div class="eyebrow">A little reminder</div>
+    <h2>Distance is annoying, <span class="pink-text">isn't it?</span></h2>
+    <p class="section-intro">
+      Especially when there's someone you'd rather have right beside you.
+    </p>
+
+    <div class="distance-card">
+      <div class="big-heart">💗</div>
+      <p>
+        My phone is tired of being the only place I get to see you. 😭
+        <br>
+        Some things would just be nicer in person.
+      </p>
+
+      <button class="btn" onclick="missMe()">Press if you miss me</button>
+
+      <div class="miss-response" id="missResponse"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. SECRET SURPRISE -->
+
+<section class="secret-section" id="secret">
+  <div class="container center">
+    <div class="eyebrow">Psst... one more thing</div>
+    <h2>A tiny <span class="pink-text">secret.</span></h2>
+    <p class="section-intro">
+      There's something I've been meaning to tell you.
+    </p>
+
+    <div class="secret-card">
+      <div style="font-size:35px;">🎀</div>
+      <p>
+        You've reached the secret part of this little website.
+        I suppose that means you've been exploring properly.
+      </p>
+
+      <button class="btn" style="margin-top:20px;" onclick="revealSecret()">
+        Reveal my secret ♡
+      </button>
+
+      <div class="secret-message" id="secretMessage">
+        I hope you know you're not just pretty.
+        You're becoming one of my favourite distractions.
+        And honestly? I'm not even complaining. ♡
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. HEARTFELT ENDING -->
+
+<section class="ending-section" id="ending">
+  <div class="ending-content">
+    <div class="end-heart">♡</div>
+    <div class="eyebrow">Before you go</div>
+    <h2>One last thing, <span class="pink-text">Princess.</span></h2>
+
+    <p>
+      I hope this made you smile, even if it was just for a moment.
+      I made this because I wanted to do something a little different
+      for someone who has become quite special to me.
+    </p>
+
+    <p>
+      You deserve the little reminders, the thoughtful gestures,
+      and all the sweetness that comes with being appreciated.
+    </p>
+
+    <p>
+      So whenever you come across this page again, remember that
+      someone thought you were worth making a whole website for.
+    </p>
+
+    <div class="signature">With a little affection, ♡</div>
+
+    <button class="btn btn-outline" style="margin-top:35px;" onclick="goTo('home')">
+      Read it again
+    </button>
+  </div>
+</section>
+
+<footer>
+  MADE WITH LOVE, A LITTLE SHYNESS & TOO MANY HEARTS ♡
+</footer>
+
+<script>
+/* Smooth navigation */
+
+function goTo(sectionId) {
+  document.getElementById(sectionId).scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+/* Floating hearts */
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "floating-heart";
+  heart.innerHTML = Math.random() > 0.5 ? "♡" : "♥";
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (12 + Math.random() * 18) + "px";
+  heart.style.animationDuration = (7 + Math.random() * 7) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 14000);
+}
+
+setInterval(createHeart, 900);
+
+/* Envelope */
+
+let letterOpened = false;
+
+function openLetter() {
+  const envelope = document.getElementById("envelope");
+  const hint = document.getElementById("letterHint");
+
+  letterOpened = !letterOpened;
+
+  envelope.classList.toggle("open", letterOpened);
+
+  hint.textContent = letterOpened
+    ? "A little letter, just for you ♡"
+    : "Tap the envelope to open your letter ♡";
+}
+
+/* Thought jar */
+
+const thoughts = [
+  "Breaking news: someone is living rent-free in my head. Unfortunately, she knows she's pretty. 😭",
+  "Just a reminder that you're ridiculously adorable.",
+  "I hope something makes you smile today. Preferably me.",
+  "If being pretty was a crime, I fear you'd be in serious trouble.",
+  "Somewhere, someone is smiling at their phone because of you. Hint: it's me.",
+  "You're doing amazing, Princess. Don't forget that.",
+  "I wish I could send you a hug through this screen.",
+  "Your smile deserves its own appreciation post.",
+  "I don't think you understand how effortlessly lovely you are.",
+  "This is your reminder to drink water and remember that you're special. ♡",
+  "I was minding my business until you became my business. 😭",
+  "You make the little things feel a little more special."
+];
+
+let previousThought = -1;
+
+function newThought() {
+  let nextThought;
+
+  do {
+    nextThought = Math.floor(Math.random() * thoughts.length);
+  } while (nextThought === previousThought);
+
+  previousThought = nextThought;
+
+  const box = document.getElementById("thoughtText");
+
+  box.style.opacity = "0";
+
+  setTimeout(() => {
+    box.textContent = thoughts[nextThought];
+    box.style.opacity = "1";
+  }, 200);
+}
+
+/* Miss me button */
+
+const missMessages = [
+  "I knew it. Come here, you. ♡",
+  "Aww. Sending you the biggest virtual hug.",
+  "Well, I miss you too, silly.",
+  "Distance is really doing too much. 😭",
+  "You could always stop missing me and come steal a hug.",
+  "Consider this your official reminder that you're adored."
+];
+
+function missMe() {
+  const response = document.getElementById("missResponse");
+
+  const message = missMessages[
+    Math.floor(Math.random() * missMessages.length)
+  ];
+
+  response.textContent = message;
+}
+
+/* Secret surprise */
+
+function revealSecret() {
+  const message = document.getElementById("secretMe
