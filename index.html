@@ -4,17 +4,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For My Princess ♡</title>
+<title>For Princess ♡</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --pink: #f5b8cb;
-  --deep: #c65f85;
-  --dark: #553342;
-  --muted: #987785;
+  --pink: #f5c3d3;
+  --deep: #c45d83;
+  --dark: #583847;
+  --muted: #987b87;
   --cream: #fff9fb;
   --light: #fff0f5;
 }
@@ -32,8 +31,8 @@ html {
 
 body {
   font-family: 'DM Sans', sans-serif;
-  color: var(--dark);
   background: var(--cream);
+  color: var(--dark);
   overflow-x: hidden;
 }
 
@@ -47,9 +46,13 @@ section {
 }
 
 .container {
-  width: 100%;
   max-width: 850px;
+  width: 100%;
   margin: auto;
+}
+
+.center {
+  text-align: center;
 }
 
 h1, h2, h3 {
@@ -57,52 +60,50 @@ h1, h2, h3 {
 }
 
 h2 {
-  font-size: clamp(32px, 7vw, 47px);
+  font-size: clamp(32px, 7vw, 46px);
   line-height: 1.2;
   margin-bottom: 16px;
 }
 
+.pink {
+  color: var(--deep);
+}
+
 .eyebrow {
   color: var(--deep);
-  text-transform: uppercase;
-  letter-spacing: 3px;
   font-size: 11px;
   font-weight: 700;
-  margin-bottom: 14px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
 }
 
-.section-intro {
-  color: var(--muted);
-  line-height: 1.8;
+.intro {
   max-width: 550px;
-  margin: 0 auto 38px;
+  margin: 0 auto 35px;
   font-size: 14px;
-}
-
-.center {
-  text-align: center;
-}
-
-.pink-text {
-  color: var(--deep);
+  line-height: 1.9;
+  color: var(--muted);
 }
 
 .btn {
-  display: inline-block;
   border: none;
+  border-radius: 50px;
+  padding: 14px 25px;
   background: var(--deep);
   color: white;
-  padding: 14px 25px;
-  border-radius: 50px;
-  font-weight: 600;
   font-size: 13px;
+  font-weight: 600;
   transition: .25s;
-  box-shadow: 0 8px 22px #c65f8530;
+  box-shadow: 0 8px 20px #c45d8325;
+}
+
+.btn:active {
+  transform: scale(.96);
 }
 
 .btn:hover {
-  transform: translateY(-3px);
-  background: #ad4c71;
+  background: #a94b70;
 }
 
 .btn-outline {
@@ -112,17 +113,12 @@ h2 {
   box-shadow: none;
 }
 
-.btn-outline:hover {
-  background: var(--light);
-  color: var(--deep);
-}
-
 /* Floating hearts */
 
 .floating-heart {
   position: fixed;
   bottom: -30px;
-  color: #e9a3bc;
+  color: #e8a2bb;
   opacity: .35;
   pointer-events: none;
   z-index: 0;
@@ -131,7 +127,7 @@ h2 {
 
 @keyframes floatUp {
   to {
-    transform: translateY(-110vh) rotate(35deg);
+    transform: translateY(-110vh) rotate(40deg);
     opacity: 0;
   }
 }
@@ -144,65 +140,67 @@ h2 {
   justify-content: center;
   align-items: center;
   text-align: center;
-  position: relative;
-  overflow: hidden;
   padding: 30px 20px;
   background:
-    radial-gradient(circle at 20% 20%, #f9d6e3 0, transparent 30%),
-    radial-gradient(circle at 80% 80%, #f6dbe5 0, transparent 35%),
+    radial-gradient(circle at 20% 20%, #f9d6e3, transparent 35%),
+    radial-gradient(circle at 80% 80%, #f6dbe5, transparent 35%),
     linear-gradient(135deg, #fff9fb, #ffeef4);
 }
 
 .hero-content {
   max-width: 650px;
-  position: relative;
-  z-index: 1;
-}
-
-.hero-small {
-  font-size: 13px;
-  color: var(--deep);
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  margin-bottom: 25px;
-}
-
-.hero h1 {
-  font-size: clamp(55px, 13vw, 95px);
-  color: var(--deep);
-  line-height: 1.05;
-  margin-bottom: 20px;
-}
-
-.hero p {
-  font-size: 14px;
-  color: var(--muted);
-  line-height: 1.9;
-  max-width: 400px;
-  margin: 0 auto 30px;
 }
 
 .hero-heart {
-  font-size: 32px;
   display: block;
-  margin-bottom: 15px;
-  animation: heartbeat 1.8s infinite;
+  font-size: 36px;
+  margin-bottom: 20px;
+  animation: heartbeat 1.7s infinite;
 }
 
 @keyframes heartbeat {
   50% { transform: scale(1.2); }
 }
 
+.hero-small {
+  color: var(--deep);
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  color: var(--deep);
+  font-size: clamp(55px, 13vw, 90px);
+  margin-bottom: 20px;
+}
+
+.hero p {
+  max-width: 400px;
+  margin: 0 auto 30px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.hero-note {
+  margin-top: 45px;
+  color: #b58a9a;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
 /* Little things */
 
-.little-section {
+.little-section, .adore-section, .distance-section {
   background: white;
 }
 
-.little-grid {
+.little-grid, .adore-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 15px;
+  gap: 14px;
   margin-top: 35px;
 }
 
@@ -216,37 +214,33 @@ h2 {
 }
 
 .little-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 12px 25px #b95b7c12;
+  transform: translateY(-4px);
 }
 
-.little-card .emoji {
-  font-size: 25px;
-  display: block;
-  margin-bottom: 13px;
+.little-card span {
+  font-size: 26px;
 }
 
 .little-card h3 {
   font-size: 18px;
-  margin-bottom: 8px;
+  margin: 12px 0 8px;
 }
 
 .little-card p {
-  font-size: 12px;
-  line-height: 1.7;
   color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
 }
 
 /* Letter */
 
-.letter-section {
+.letter-section, .jar-section, .secret-section {
   background: #fff2f6;
 }
 
 .envelope-wrap {
-  max-width: 440px;
+  max-width: 430px;
   margin: 45px auto 0;
-  text-align: center;
 }
 
 .envelope {
@@ -254,9 +248,9 @@ h2 {
   height: 230px;
   background: #e9a9bf;
   border-radius: 8px;
-  box-shadow: 0 15px 30px #a95c761c;
   overflow: hidden;
   cursor: pointer;
+  box-shadow: 0 15px 30px #a95c761c;
 }
 
 .envelope::before {
@@ -266,8 +260,8 @@ h2 {
   background: #f4c6d5;
   clip-path: polygon(0 0, 50% 55%, 100% 0);
   z-index: 3;
-  transition: .6s;
   transform-origin: top;
+  transition: .6s;
 }
 
 .envelope::after {
@@ -279,6 +273,10 @@ h2 {
   z-index: 2;
 }
 
+.envelope.open::before {
+  transform: rotateX(180deg);
+}
+
 .envelope-heart {
   position: absolute;
   z-index: 4;
@@ -288,20 +286,16 @@ h2 {
   font-size: 35px;
 }
 
-.envelope.open::before {
-  transform: rotateX(180deg);
-}
-
 .letter-paper {
   position: absolute;
   z-index: 1;
   left: 5%;
-  width: 90%;
   bottom: 10px;
+  width: 90%;
   height: 190px;
   background: white;
   border-radius: 5px;
-  padding: 20px;
+  padding: 18px;
   text-align: left;
   transition: .7s;
   overflow: hidden;
@@ -314,126 +308,108 @@ h2 {
 .letter-paper h3 {
   color: var(--deep);
   font-size: 21px;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .letter-paper p {
+  color: var(--muted);
   font-size: 11px;
   line-height: 1.7;
-  color: var(--muted);
 }
 
 .letter-hint {
-  font-size: 12px;
   color: var(--muted);
+  font-size: 12px;
   margin-top: 20px;
 }
 
-/* Things I adore */
-
-.adore-section {
-  background: white;
-}
-
-.adore-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 13px;
-  margin-top: 35px;
-}
+/* Ten things */
 
 .adore-card {
-  border-radius: 18px;
   background: #fff5f8;
-  padding: 20px 15px;
-  min-height: 125px;
   border: 1px solid #f9e2ea;
+  border-radius: 18px;
+  padding: 20px 15px;
+  min-height: 115px;
   text-align: left;
 }
 
 .adore-card span {
-  font-size: 20px;
+  color: var(--deep);
+  font-weight: 700;
 }
 
 .adore-card p {
+  color: #805b6a;
   font-size: 12px;
   line-height: 1.7;
   margin-top: 10px;
-  color: #805b6a;
 }
 
 /* Thought jar */
 
-.jar-section {
-  background: #fff2f6;
-}
-
 .jar {
-  width: 150px;
-  height: 175px;
+  width: 145px;
+  height: 170px;
+  margin: 35px auto 25px;
   border: 3px solid #e6a9bf;
   border-radius: 25px 25px 35px 35px;
-  margin: 30px auto 25px;
-  position: relative;
+  background: #ffffff80;
   display: flex;
   justify-content: center;
   align-items: center;
-  background: #ffffff80;
+  position: relative;
   box-shadow: inset 0 0 25px #f6c6d8;
 }
 
 .jar::before {
   content: "";
   position: absolute;
+  top: -14px;
   width: 75px;
   height: 15px;
-  top: -14px;
+  background: #f8dce6;
   border: 3px solid #e6a9bf;
   border-radius: 7px;
-  background: #f8dce6;
 }
 
 .jar span {
-  font-size: 65px;
+  font-size: 60px;
 }
 
 .thought-box {
   max-width: 440px;
-  min-height: 85px;
+  min-height: 90px;
   margin: 0 auto 25px;
   padding: 22px;
-  border-radius: 18px;
   background: white;
-  box-shadow: 0 8px 20px #a95c7610;
+  border-radius: 18px;
   display: flex;
-  align-items: center;
   justify-content: center;
+  align-items: center;
+  box-shadow: 0 8px 20px #a95c7610;
 }
 
 .thought-box p {
+  color: var(--deep);
   font-family: 'Playfair Display', serif;
   font-size: 18px;
   line-height: 1.6;
-  color: var(--deep);
+  transition: opacity .2s;
 }
 
 /* Distance */
 
-.distance-section {
-  background: white;
-}
-
 .distance-card {
-  margin: 35px auto 0;
   max-width: 580px;
-  background: linear-gradient(135deg, #fff1f6, #fff9fb);
-  border-radius: 25px;
+  margin: 35px auto 0;
   padding: 35px 23px;
-  text-align: center;
+  background: linear-gradient(135deg, #fff1f6, #fff9fb);
   border: 1px solid #f5dce5;
+  border-radius: 25px;
 }
 
-.distance-card .big-heart {
+.big-heart {
   font-size: 45px;
   margin-bottom: 15px;
 }
@@ -456,10 +432,6 @@ h2 {
 
 /* Secret */
 
-.secret-section {
-  background: #fff2f6;
-}
-
 .secret-card {
   max-width: 500px;
   margin: 35px auto 0;
@@ -470,10 +442,10 @@ h2 {
 }
 
 .secret-card p {
+  color: var(--muted);
   font-size: 13px;
   line-height: 1.9;
-  color: var(--muted);
-  margin-top: 15px;
+  margin: 15px 0 22px;
 }
 
 .secret-message {
@@ -503,8 +475,8 @@ h2 {
 .ending-section {
   min-height: 85svh;
   display: flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
   text-align: center;
   background:
     radial-gradient(circle at 50% 20%, #f8d6e2, transparent 45%),
@@ -515,7 +487,7 @@ h2 {
   max-width: 600px;
 }
 
-.ending-content .end-heart {
+.end-heart {
   font-size: 45px;
   margin-bottom: 20px;
 }
@@ -526,16 +498,16 @@ h2 {
 }
 
 .ending-content p {
+  color: var(--muted);
   font-size: 14px;
   line-height: 2;
-  color: var(--muted);
   margin-bottom: 18px;
 }
 
 .signature {
+  color: var(--deep);
   font-family: 'Playfair Display', serif;
   font-size: 25px;
-  color: var(--deep);
   font-style: italic;
   margin-top: 30px;
 }
@@ -543,44 +515,28 @@ h2 {
 footer {
   text-align: center;
   padding: 25px 15px;
-  background: #fff;
+  background: white;
   color: #b28b9a;
   font-size: 10px;
   letter-spacing: 1px;
 }
 
-/* Mobile */
-
-@media (max-width: 550px) {
+@media(max-width: 550px) {
   section {
     padding: 70px 18px;
   }
 
-  .little-grid,
-  .adore-grid {
+  .little-grid, .adore-grid {
     gap: 10px;
   }
 
-  .little-card {
-    padding: 20px 14px;
-  }
-
-  .little-card h3 {
-    font-size: 16px;
-  }
-
-  .adore-card {
-    padding: 17px 12px;
-  }
-
-  .envelope {
-    height: 215px;
+  .little-card, .adore-card {
+    padding: 18px 13px;
   }
 }
 
-@media (max-width: 350px) {
-  .little-grid,
-  .adore-grid {
+@media(max-width: 350px) {
+  .little-grid, .adore-grid {
     grid-template-columns: 1fr;
   }
 }
@@ -600,12 +556,8 @@ footer {
       I made a little corner of the internet just for you.
       Nothing too serious... just a few things I thought you should know.
     </p>
-    <button class="btn" onclick="goTo('little')">
-      Come inside ♡
-    </button>
-    <div style="margin-top:45px;color:#b58a9a;font-size:11px;letter-spacing:2px;">
-      MADE WITH A LITTLE TOO MUCH AFFECTION
-    </div>
+    <button class="btn" onclick="goTo('little')">Come inside ♡</button>
+    <div class="hero-note">MADE WITH A LITTLE TOO MUCH AFFECTION</div>
   </div>
 </section>
 
@@ -614,35 +566,35 @@ footer {
 <section class="little-section" id="little">
   <div class="container center">
     <div class="eyebrow">The little things</div>
-    <h2>It's the little things <span class="pink-text">about you.</span></h2>
-    <p class="section-intro">
+    <h2>It's the little things <span class="pink">about you.</span></h2>
+    <p class="intro">
       Sometimes it's not even the big things. It's the tiny details
       that somehow make you so easy to adore.
     </p>
 
     <div class="little-grid">
       <div class="little-card">
-        <span class="emoji">♡</span>
+        <span>♡</span>
         <h3>Your smile</h3>
         <p>Honestly, you should be careful with that smile. It's becoming a serious distraction.</p>
       </div>
 
       <div class="little-card">
-        <span class="emoji">☁️</span>
+        <span>☁️</span>
         <h3>Your presence</h3>
-        <p>Somehow, even an ordinary conversation with you can make my day better.</p>
+        <p>Even an ordinary conversation with you somehow makes my day better.</p>
       </div>
 
       <div class="little-card">
-        <span class="emoji">✨</span>
+        <span>✨</span>
         <h3>Your little ways</h3>
         <p>It's the random things you do that make you you. I notice more than you think.</p>
       </div>
 
       <div class="little-card">
-        <span class="emoji">🌷</span>
+        <span>🌷</span>
         <h3>Your personality</h3>
-        <p>Pretty face, lovely personality. You're honestly making it difficult to act normal.</p>
+        <p>Pretty face, lovely personality. You're making it difficult to act normal.</p>
       </div>
     </div>
   </div>
@@ -653,8 +605,8 @@ footer {
 <section class="letter-section" id="letter">
   <div class="container center">
     <div class="eyebrow">A little letter</div>
-    <h2>Something I wanted <span class="pink-text">you to read.</span></h2>
-    <p class="section-intro">
+    <h2>Something I wanted <span class="pink">you to read.</span></h2>
+    <p class="intro">
       I could have just sent you a message, but where's the fun in that?
     </p>
 
@@ -666,9 +618,8 @@ footer {
             I was going to play it cool, but then you happened.
             So much for that. 😭
             <br><br>
-            I just wanted you to know that I genuinely enjoy having you
-            around. Even the smallest moments with you have a way of
-            staying on my mind.
+            I genuinely enjoy having you around. Even the smallest
+            moments with you have a way of staying on my mind.
             <br><br>
             Don't let this get to your head though. Actually, never mind.
             It probably already has.
@@ -678,7 +629,6 @@ footer {
         </div>
         <div class="envelope-heart">♡</div>
       </div>
-
       <p class="letter-hint" id="letterHint">Tap the envelope to open your letter ♡</p>
     </div>
   </div>
@@ -689,8 +639,8 @@ footer {
 <section class="adore-section" id="adore">
   <div class="container center">
     <div class="eyebrow">A list I could keep adding to</div>
-    <h2>10 things I <span class="pink-text">adore about you.</span></h2>
-    <p class="section-intro">
+    <h2>10 things I <span class="pink">adore about you.</span></h2>
+    <p class="intro">
       Just ten for now. Don't get too comfortable, I could make this list longer.
     </p>
 
@@ -699,7 +649,7 @@ footer {
       <div class="adore-card"><span>02 ♡</span><p>The way you make conversations interesting.</p></div>
       <div class="adore-card"><span>03 ♡</span><p>Your voice. Yes, I'm paying attention.</p></div>
       <div class="adore-card"><span>04 ♡</span><p>Your random little moments.</p></div>
-      <div class="adore-card"><span>05 ♡</span><p>How you can make me smile without even trying.</p></div>
+      <div class="adore-card"><span>05 ♡</span><p>How you make me smile without even trying.</p></div>
       <div class="adore-card"><span>06 ♡</span><p>Your personality. It's a whole experience.</p></div>
       <div class="adore-card"><span>07 ♡</span><p>The way you make ordinary days feel special.</p></div>
       <div class="adore-card"><span>08 ♡</span><p>Your little habits that make you unique.</p></div>
@@ -714,8 +664,8 @@ footer {
 <section class="jar-section" id="jar">
   <div class="container center">
     <div class="eyebrow">A jar full of thoughts</div>
-    <h2>Little reminders <span class="pink-text">for you.</span></h2>
-    <p class="section-intro">
+    <h2>Little reminders <span class="pink">for you.</span></h2>
+    <p class="intro">
       Whenever you need a little smile, pick a thought from the jar.
     </p>
 
@@ -734,8 +684,8 @@ footer {
 <section class="distance-section" id="distance">
   <div class="container center">
     <div class="eyebrow">A little reminder</div>
-    <h2>Distance is annoying, <span class="pink-text">isn't it?</span></h2>
-    <p class="section-intro">
+    <h2>Distance is annoying, <span class="pink">isn't it?</span></h2>
+    <p class="intro">
       Especially when there's someone you'd rather have right beside you.
     </p>
 
@@ -748,19 +698,18 @@ footer {
       </p>
 
       <button class="btn" onclick="missMe()">Press if you miss me</button>
-
       <div class="miss-response" id="missResponse"></div>
     </div>
   </div>
 </section>
 
-<!-- 7. SECRET SURPRISE -->
+<!-- 7. SECRET -->
 
 <section class="secret-section" id="secret">
   <div class="container center">
     <div class="eyebrow">Psst... one more thing</div>
-    <h2>A tiny <span class="pink-text">secret.</span></h2>
-    <p class="section-intro">
+    <h2>A tiny <span class="pink">secret.</span></h2>
+    <p class="intro">
       There's something I've been meaning to tell you.
     </p>
 
@@ -771,7 +720,7 @@ footer {
         I suppose that means you've been exploring properly.
       </p>
 
-      <button class="btn" style="margin-top:20px;" onclick="revealSecret()">
+      <button class="btn" id="secretButton" onclick="revealSecret()">
         Reveal my secret ♡
       </button>
 
@@ -784,13 +733,13 @@ footer {
   </div>
 </section>
 
-<!-- 8. HEARTFELT ENDING -->
+<!-- 8. ENDING -->
 
 <section class="ending-section" id="ending">
   <div class="ending-content">
     <div class="end-heart">♡</div>
     <div class="eyebrow">Before you go</div>
-    <h2>One last thing, <span class="pink-text">Princess.</span></h2>
+    <h2>One last thing, <span class="pink">Princess.</span></h2>
 
     <p>
       I hope this made you smile, even if it was just for a moment.
@@ -810,7 +759,7 @@ footer {
 
     <div class="signature">With a little affection, ♡</div>
 
-    <button class="btn btn-outline" style="margin-top:35px;" onclick="goTo('home')">
+    <button class="btn btn-outline" style="margin-top:35px" onclick="goTo('home')">
       Read it again
     </button>
   </div>
@@ -821,33 +770,22 @@ footer {
 </footer>
 
 <script>
-/* Smooth navigation */
+"use strict";
+
+/* Navigation */
 
 function goTo(sectionId) {
-  document.getElementById(sectionId).scrollIntoView({
-    behavior: "smooth"
-  });
+  const section = document.getElementById(sectionId);
+
+  if (section) {
+    section.scrollIntoView({
+      behavior: "smooth",
+      block: "start"
+    });
+  }
 }
 
-/* Floating hearts */
-
-function createHeart() {
-  const heart = document.createElement("div");
-  heart.className = "floating-heart";
-  heart.innerHTML = Math.random() > 0.5 ? "♡" : "♥";
-
-  heart.style.left = Math.random() * 100 + "vw";
-  heart.style.fontSize = (12 + Math.random() * 18) + "px";
-  heart.style.animationDuration = (7 + Math.random() * 7) + "s";
-
-  document.body.appendChild(heart);
-
-  setTimeout(() => heart.remove(), 14000);
-}
-
-setInterval(createHeart, 900);
-
-/* Envelope */
+/* Envelope interaction */
 
 let letterOpened = false;
 
@@ -884,21 +822,21 @@ const thoughts = [
 let previousThought = -1;
 
 function newThought() {
-  let nextThought;
+  let next;
 
   do {
-    nextThought = Math.floor(Math.random() * thoughts.length);
-  } while (nextThought === previousThought);
+    next = Math.floor(Math.random() * thoughts.length);
+  } while (next === previousThought);
 
-  previousThought = nextThought;
+  previousThought = next;
 
-  const box = document.getElementById("thoughtText");
+  const output = document.getElementById("thoughtText");
 
-  box.style.opacity = "0";
+  output.style.opacity = "0";
 
-  setTimeout(() => {
-    box.textContent = thoughts[nextThought];
-    box.style.opacity = "1";
+  setTimeout(function() {
+    output.textContent = thoughts[next];
+    output.style.opacity = "1";
   }, 200);
 }
 
@@ -916,14 +854,44 @@ const missMessages = [
 function missMe() {
   const response = document.getElementById("missResponse");
 
-  const message = missMessages[
-    Math.floor(Math.random() * missMessages.length)
-  ];
+  const random = Math.floor(Math.random() * missMessages.length);
 
-  response.textContent = message;
+  response.textContent = missMessages[random];
 }
 
 /* Secret surprise */
 
 function revealSecret() {
-  const message = document.getElementById("secretMe
+  const message = document.getElementById("secretMessage");
+  const button = document.getElementById("secretButton");
+
+  message.classList.add("show");
+  button.textContent = "You found it ♡";
+  button.disabled = true;
+}
+
+/* Floating hearts */
+
+function createHeart() {
+  const heart = document.createElement("div");
+
+  heart.className = "floating-heart";
+  heart.textContent = Math.random() > 0.5 ? "♡" : "♥";
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (12 + Math.random() * 18) + "px";
+  heart.style.animationDuration = (7 + Math.random() * 7) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(function() {
+    heart.remove();
+  }, 14000);
+}
+
+setInterval(createHeart, 1000);
+
+</script>
+
+</body>
+</html>
